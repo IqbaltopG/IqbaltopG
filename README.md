@@ -1,4 +1,4 @@
-# Halo, Iqbal di sini! 👋 
+# Halo, Ngaran Ulun Iqbal 👋 
 
 > **Offensive Generalist & Drone Architect** | namanya juga orang nanya.
 
@@ -9,7 +9,7 @@
 - 📍 **Location:** Kalimantan, ID
 - 🐧 **Daily Driver:** EndeavourOS / Arch Linux (Kitty Terminal Enthusiast)
 - 🛡️ **Focus:** Red Teaming, Autonomous Drone Systems, & Network Security
-- 🎣 **Off-duty:** Fishing & Gaming (Dirt Rally 2.0)
+- 🎣 **Off-duty:** Fishing & Gaming (EURO TRUCKS SIMULATOR 2)
 
 ---
 
@@ -21,7 +21,6 @@
 ### 🚁 Featured Projects
 - **[DRONE-TEST-](https://github.com/IqbaltopG/DRONE-TEST-)**: Arsitektur drone otonom (MAVSDK + PX4) dengan presisi *pathfinding* menggunakan Haversine & *Computer Vision* (OpenCV) untuk deteksi target.
 - **[f609-pentest-journal](https://github.com/IqbaltopG/f609-pentest-journal)**: Dokumentasi teknis eksploitasi jaringan dan analisis CVE pada infrastruktur ISP.
-- **[ians](https://github.com/IqbaltopG/ians)**: *All-in-One* Golang Security Toolkit untuk operasi *tactical recon* dan *bruteforcing*.
 
 ---
 

@@ -23,12 +23,14 @@
 - **[f609-pentest-journal](https://github.com/IqbaltopG/f609-pentest-journal)**: Dokumentasi teknis eksploitasi jaringan dan analisis CVE pada infrastruktur ISP.
 
 ---
-
 ### 📊 Vital Statistics
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=IqbaltopG&show_icons=true&theme=radical&hide_border=true" alt="Stats Iqbal" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=IqbaltopG&layout=compact&theme=radical&hide_border=true" alt="Top Langs" />
-</p>
+
+<div align="center">
+  
+  ![Stats Iqbal](https://github-readme-stats.vercel.app/api?username=IqbaltopG&show_icons=true&theme=radical&hide_border=true)
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IqbaltopG&layout=compact&theme=radical&hide_border=true)
+
+</div>
 
 ---
 

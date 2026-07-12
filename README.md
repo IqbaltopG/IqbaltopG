@@ -9,7 +9,7 @@
 - 📍 **Location:** Kalimantan, ID
 - 🐧 **Daily Driver:** EndeavourOS / Arch Linux (Kitty Terminal Enthusiast)
 - 🛡️ **Focus:** Red Teaming, Autonomous Drone Systems, & Network Security
-- 🎣 **Off-duty:** Fishing & Gaming (EURO TRUCKS SIMULATOR 2)
+- 🎣 **Off-duty:** Fishing & Gaming (EURO TRUCKS SIMULATOR 2/EFOOTBALL)
 
 ---
 

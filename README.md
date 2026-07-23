@@ -31,8 +31,3 @@
   ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=IqbaltopG&layout=compact&theme=radical&hide_border=true)
 
 </div>
-
----
-
-### 🔗 Connect via Secure Channel
-[<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />](https://github.com/IqbaltopG)
